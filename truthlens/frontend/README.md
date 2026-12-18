@@ -9,10 +9,6 @@ The modern, editorial-style analysis interface for the TruthLens misinformation 
 - **Styling**: Tailwind CSS
 - **Icons**: Lucide React
 
-## Live Deployment
-- **Frontend**: [https://truthlens-omega.vercel.app](https://truthlens-omega.vercel.app)
-- **Backend API**: [https://truthlens-api-4vou.onrender.com](https://truthlens-api-4vou.onrender.com)
-
 ## Prerequisites
 - Node.js 18+
 - npm

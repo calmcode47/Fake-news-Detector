@@ -41,9 +41,5 @@ This repository is organized into the following components:
    npm run dev
    ```
 
-## Live Deployment
-- **Frontend**: [https://truthlens-omega.vercel.app](https://truthlens-omega.vercel.app)
-- **Backend API**: [https://truthlens-api-4vou.onrender.com](https://truthlens-api-4vou.onrender.com)
-
 ## Repository
 - **Current Home**: [https://github.com/calmcode47/Fake-news-Detector.git](https://github.com/calmcode47/Fake-news-Detector.git)
